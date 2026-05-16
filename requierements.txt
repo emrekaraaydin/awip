@@ -1,0 +1,5 @@
+langgraph
+httpx
+beautifulsoup4
+ddgs
+requests
